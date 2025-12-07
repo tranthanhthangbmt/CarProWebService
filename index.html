@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCity Master - Siêu Thị Phụ Tùng & Spa Xe Hơi 4.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">AutoCity Master</div>
+                <ul class="nav-links">
+                    <li><a href="#">Trang Chủ</a></li>
+                    <li><a href="#products">Sản Phẩm</a></li>
+                    <li><a href="#services">Dịch Vụ</a></li>
+                    <li><a href="#about">Về Chúng Tôi</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <button class="btn btn-secondary" id="loginBtn">Đăng Nhập (B2B)</button>
+                    <button class="btn btn-primary">Đăng Ký</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>KHO HÀNG SỐ 1 THÀNH PHỐ</h1>
+            <p>Phụ tùng chính hãng - Dịch vụ đỉnh cao - Công nghệ 4.0</p>
+            
+            <!-- Smart Search -->
+            <div class="search-container">
+                <select>
+                    <option value="">Chọn Hãng Xe</option>
+                    <option value="toyota">Toyota</option>
+                    <option value="vinfast">VinFast</option>
+                    <option value="bmw">BMW</option>
+                </select>
+                <select>
+                    <option value="">Chọn Đời Xe</option>
+                    <option value="2023">2023</option>
+                    <option value="2022">2022</option>
+                </select>
+                <input type="text" placeholder="Nhập số VIN hoặc tên phụ tùng...">
+                <button class="search-btn">TÌM KIẾM</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="container">
+        <h2 class="section-title">Danh Mục Sản Phẩm</h2>
+        
+        <div class="category-tabs">
+            <button class="tab-btn active" onclick="filterProducts('all')">Tất Cả</button>
+            <button class="tab-btn" onclick="filterProducts('ev')">Phụ Tùng Xe Điện (EV)</button>
+            <button class="tab-btn" onclick="filterProducts('traditional')">Phụ Tùng Xe Truyền Thống</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected here by JS -->
+        </div>
+    </section>
+
+    <!-- Service Booking Section -->
+    <section id="services" class="container">
+        <h2 class="section-title">Đặt Lịch Chăm Sóc & Độ Xe</h2>
+        <div style="background: var(--bg-card); padding: 40px; border-radius: 10px; max-width: 800px; margin: 0 auto; border: 1px solid #333;">
+            <form id="bookingForm" style="display: grid; gap: 20px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <input type="text" placeholder="Họ tên của bạn" style="padding: 12px; background: #222; border: 1px solid #444; color: #fff; border-radius: 5px;">
+                    <input type="tel" placeholder="Số điện thoại" style="padding: 12px; background: #222; border: 1px solid #444; color: #fff; border-radius: 5px;">
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <input type="text" placeholder="Dòng xe (VD: VinFast VF8)" style="padding: 12px; background: #222; border: 1px solid #444; color: #fff; border-radius: 5px;">
+                    <input type="datetime-local" style="padding: 12px; background: #222; border: 1px solid #444; color: #fff; border-radius: 5px;">
+                </div>
+                <textarea placeholder="Ghi chú dịch vụ mong muốn..." rows="4" style="padding: 12px; background: #222; border: 1px solid #444; color: #fff; border-radius: 5px;"></textarea>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">XÁC NHẬN ĐẶT LỊCH</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container about-content">
+            <h2 class="section-title">Về Chúng Tôi</h2>
+            <div class="about-text">
+                <p>
+                    AutoCity Master tự hào khẳng định vị thế là Hệ sinh thái Phụ tùng & Chăm sóc xe hơi số 1 Thành phố, nơi quy tụ tinh hoa công nghệ và dịch vụ đỉnh cao. Với quy mô kho hàng khổng lồ, chúng tôi cam kết đáp ứng mọi nhu cầu của thị trường, từ những chi tiết nhỏ nhất như con ốc vít xe tải hạng nặng đến các giải pháp năng lượng tiên tiến cho pin xe điện đời mới. 
+                    <br><br>
+                    Không chỉ là một nhà cung cấp, AutoCity Master là đối tác chiến lược tin cậy của hàng ngàn Gara và là điểm đến lý tưởng cho những chủ xe sành điệu. Sức mạnh của chúng tôi nằm ở sự đa dạng tuyệt đối, chất lượng chính hãng và tốc độ phục vụ thần tốc. Tại AutoCity Master, chúng tôi không chỉ bán phụ tùng, chúng tôi kiến tạo chuẩn mực mới cho ngành dịch vụ ô tô 4.0, mang đến sự an tâm và đẳng cấp vượt trội cho mọi hành trình của bạn.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AutoCity Master. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
